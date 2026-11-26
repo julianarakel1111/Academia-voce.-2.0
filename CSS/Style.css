@@ -1,0 +1,168 @@
+* {
+    margin: 0px;
+}
+
+header {
+    background: black;
+    height: 60px;
+    width: 100%;
+    position: relative;
+    top: 0;
+    
+}
+header a {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    padding: 0px;
+    left: 30px;
+    margin-left:20px;
+    display: inline-block;
+}
+header h1{
+    color: orange;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 30px;
+    padding: 15px;
+    display: inline-block;
+
+}
+
+.logo {
+    display: inline-block;
+    margin-left: 30px;
+    vertical-align: middle;
+}
+
+.menu {
+    display: inline-block;
+    margin-left: 800px;
+    vertical-align: middle;
+}
+
+.menu a:hover{
+    border: 2px solid red;
+    padding: 11px;
+}
+
+body {
+    background: white;
+}
+
+.banner1 {
+    width: 1515px;
+    height: 450px;
+    position: relative;
+}
+
+.acessar {
+    position: absolute;
+    top:440px;
+    right: 40px;
+    background: rgb(41, 113, 62);
+    color: white;
+    padding: 15px;
+    border-radius: 50px;
+    border: 2px solid white;
+}
+
+.planotit {
+    color: black;
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+     background: orange;
+    border: 2px solid orange;
+    padding: 5px;
+    text-align: center;
+
+}
+
+h2{
+    margin-bottom: 10px;
+    font-size: 15;
+    color: white;
+}
+
+.preco {
+    background: orange;
+    border: 2px solid orange;
+    border-radius: 20px;
+    padding: 5px;
+    bottom: 1000px;
+    color: white;
+    text-align: center;
+
+}
+
+.container {
+    margin: 30px;
+}
+
+.div1 {
+    background: black;
+    border: 1px solid black;
+    height: 550px;
+    width: 300px;
+    display: inline-block;
+    margin: 50px;
+    position: relative;
+    left: 8%;
+    top: 0px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    vertical-align: top;
+    
+}
+
+.img {
+    height: 450px;
+    width: 299px;
+    border: 1px solid black;
+    border: 100px;
+}
+
+.conteudo {
+    padding: 20px;
+}
+
+.whats {
+    height: 80px;
+    width: 80px;
+    border-radius: 50px;
+    background: rgb(59, 222, 59);
+    color: white;
+    text-align: center;
+    position: fixed;
+    left: 1350px;
+    bottom: 40px;
+}
+
+.vendido {
+    position: absolute;
+    top:0px;
+    right: 2px;
+    background: greenyellow;
+    color: black;
+    padding: 15px;
+    border-radius: 20px;
+    border: 2px solid greenyellow;
+}
+
+.bene {
+    color: black;
+}
+.lista {
+    background: orange;
+    color: black;
+    padding: 10px;
+    margin: 0px;
+    bottom: 10px;
+    text-align: left;
+}
+
+footer {
+    background: black;
+    padding: 15px;
+    color: white;
+    text-align: center;
+}
